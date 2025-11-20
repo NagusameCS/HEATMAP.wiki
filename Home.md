@@ -1,5 +1,3 @@
-# HEATMAP — Local LLM Benchmarking & Heatmap Generator
-
 Overview
 --------
 HEATMAP is a lightweight, local tool to benchmark LLM models served via Ollama (or similar local API), aggregate evaluation JSONs, and produce CSV heatmaps (model × temperature) and derivatives (d/dT). The project is targeted at researchers and engineers who want reproducible local benchmarking, simple evaluator aggregation, and CSV outputs for downstream analysis.
