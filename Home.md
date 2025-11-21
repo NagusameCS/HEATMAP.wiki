@@ -1,3 +1,6 @@
+
+<img width="1280" height="640" alt="IRIS-MD (1)" src="https://github.com/user-attachments/assets/50993926-fbd1-4456-961e-46473972f42c" />
+
 Overview
 --------
 HEATMAP is a lightweight, local tool to benchmark LLM models served via Ollama (or similar local API), aggregate evaluation JSONs, and produce CSV heatmaps (model × temperature) and derivatives (d/dT). The project is targeted at researchers and engineers who want reproducible local benchmarking, simple evaluator aggregation, and CSV outputs for downstream analysis.
