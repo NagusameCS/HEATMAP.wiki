@@ -11,6 +11,7 @@ The *Maintenance* page appears similar to the screenshot above and contains seve
    Allows detailed inspection of installed models.  
    The example image shows the kind of information provided.
 <img width="811" height="482" alt="image" src="https://github.com/user-attachments/assets/3ffac21b-5de4-4580-9fbe-8396f9fb723b" />
+
 4. **Download New Models**  
    Connects to the Ollama repository and enables downloading additional models.  
    Enter the model *name* rather than its link when prompted.
