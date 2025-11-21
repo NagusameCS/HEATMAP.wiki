@@ -15,7 +15,7 @@ This section outlines the purpose of each menu category. Subsequent sections wil
    Provides tools for browsing existing data, downloading new models, purging old results, and accessing the settings menu.
 
 4. **More**  
-   Contains additional information, external links, and miscellaneous resources.
+   Contains additional information, external links, and miscellaneous resources. This section will not receive a dedicated Wiki page.
 
 5. **Shutdown Button**  
    Closes and terminates the launcher window.
