@@ -1,5 +1,4 @@
 
-<img width="1280" height="640" alt="IRIS-MD (1)" src="https://github.com/user-attachments/assets/50993926-fbd1-4456-961e-46473972f42c" />
 
 Overview
 --------
